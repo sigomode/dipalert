@@ -1,0 +1,73 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1280px; height:720px; overflow:hidden; background:#EDE4D3;
+         font-family: Helvetica, Arial, sans-serif; color:#1E3556; }
+  header { text-align:center; padding-top:44px; }
+  header h1 { font-family: Georgia, serif; font-size:46px; letter-spacing:1px; }
+  header p { margin-top:8px; font-size:21px; color:#6B7280; letter-spacing:2px; }
+  .pages { display:flex; gap:34px; justify-content:center; margin-top:44px; }
+  .page { width:250px; height:340px; background:#FFFFFF; border-radius:6px;
+          box-shadow:0 14px 28px rgba(30,53,86,0.18); padding:20px; position:relative; }
+  .page h3 { font-family: Georgia, serif; font-size:19px; margin-bottom:12px; }
+  .num { position:absolute; top:-16px; left:-16px; width:44px; height:44px; background:#C9452C;
+         color:#FFF; border-radius:50%; display:flex; align-items:center; justify-content:center;
+         font-weight:700; font-size:20px; }
+  .cap { position:absolute; bottom:-42px; left:0; right:0; text-align:center;
+         font-size:18px; font-weight:600; color:#44546C; }
+  .line { height:8px; background:#E5E0D4; border-radius:4px; margin:8px 0; }
+  .line.short { width:60%; }
+</style></head><body>
+  <header>
+    <h1>What&rsquo;s Inside the PDF</h1>
+    <p>EVERYTHING YOU NEED, FROM FABRIC TO FINISHED NOREN</p>
+  </header>
+  <div class="pages">
+    <div class="page"><div class="num">1</div>
+      <h3>Full-Size Pattern Sheets</h3>
+      <svg width="210" height="210" viewBox="0 0 210 210">
+        <rect x="6" y="6" width="198" height="198" fill="none" stroke="#1E3556" stroke-width="2" stroke-dasharray="8 6"/>
+        <path d="M30 30 L180 30 L180 170 Q140 188 105 176 Q66 162 30 174 Z" fill="none" stroke="#C9452C" stroke-width="3"/>
+        <line x1="30" y1="100" x2="180" y2="100" stroke="#94A3B8" stroke-width="2" stroke-dasharray="4 5"/>
+        <text x="58" y="60" font-size="14" fill="#1E3556">seam +1cm</text>
+      </svg>
+      <div class="cap">Print-at-home tiles</div>
+    </div>
+    <div class="page"><div class="num">2</div>
+      <h3>Step-by-Step Instructions</h3>
+      <svg width="210" height="120" viewBox="0 0 210 120">
+        <rect x="8" y="10" width="90" height="100" fill="#EDE4D3"/>
+        <path d="M18 30 L88 30 M18 50 L88 50 M18 70 L64 70" stroke="#1E3556" stroke-width="4" stroke-linecap="round"/>
+        <path d="M120 60 Q150 20 196 56" fill="none" stroke="#C9452C" stroke-width="4" stroke-linecap="round"/>
+        <circle cx="196" cy="56" r="6" fill="#C9452C"/>
+      </svg>
+      <div class="line"></div><div class="line"></div><div class="line short"></div>
+      <div class="cap">Illustrated, beginner friendly</div>
+    </div>
+    <div class="page"><div class="num">3</div>
+      <h3>Size &amp; Fabric Guide</h3>
+      <svg width="210" height="150" viewBox="0 0 210 150">
+        <rect x="14" y="16" width="52" height="110" fill="#1E3556"/>
+        <rect x="80" y="16" width="52" height="88" fill="#26436B"/>
+        <rect x="146" y="16" width="52" height="66" fill="#5D7CA6"/>
+        <text x="22" y="144" font-size="13" fill="#44546C">150</text>
+        <text x="88" y="144" font-size="13" fill="#44546C">120</text>
+        <text x="154" y="144" font-size="13" fill="#44546C">90cm</text>
+      </svg>
+      <div class="line"></div><div class="line short"></div>
+      <div class="cap">4 standard noren sizes</div>
+    </div>
+    <div class="page"><div class="num">4</div>
+      <h3>Motif Templates</h3>
+      <svg width="210" height="150" viewBox="0 0 210 150">
+        <g fill="none" stroke="#1E3556" stroke-width="4" stroke-linecap="round">
+          <path d="M20 70 Q60 20 100 70"/><path d="M36 70 Q60 40 84 70"/>
+          <path d="M110 130 Q150 80 190 130"/><path d="M126 130 Q150 100 174 130"/>
+        </g>
+        <circle cx="160" cy="40" r="18" fill="#C9452C"/>
+      </svg>
+      <div class="line"></div><div class="line short"></div>
+      <div class="cap">Waves, mountain &amp; sun</div>
+    </div>
+  </div>
+</body></html>

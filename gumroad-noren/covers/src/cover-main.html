@@ -1,0 +1,58 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1280px; height:720px; overflow:hidden; background:#F6F1E7;
+         font-family: Georgia, 'Times New Roman', serif; color:#1E3556; position:relative; }
+  .grain { position:absolute; inset:0;
+    background: radial-gradient(1200px 600px at 85% 20%, rgba(30,53,86,0.06), transparent 60%); }
+  .left { position:absolute; left:72px; top:0; width:610px; height:720px;
+          display:flex; flex-direction:column; justify-content:center; }
+  .brand { font-size:22px; letter-spacing:8px; color:#C9452C; margin-bottom:26px;
+           font-family: Helvetica, Arial, sans-serif; font-weight:600; }
+  h1 { font-size:64px; line-height:1.08; font-weight:700; letter-spacing:-1px; }
+  h1 .accent { color:#C9452C; font-style:italic; }
+  .sub { margin-top:22px; font-size:26px; line-height:1.45; color:#44546C;
+         font-family: Helvetica, Arial, sans-serif; }
+  .badges { margin-top:34px; display:flex; gap:14px; flex-wrap:wrap; }
+  .badge { border:2px solid #1E3556; border-radius:999px; padding:10px 22px;
+           font-size:20px; font-family: Helvetica, Arial, sans-serif; font-weight:600; }
+  .badge.fill { background:#1E3556; color:#F6F1E7; }
+  .right { position:absolute; right:60px; top:50%; transform:translateY(-50%); }
+</style></head><body>
+  <div class="grain"></div>
+  <div class="left">
+    <div class="brand">NOREN STUDIO</div>
+    <h1>Sew Your Own<br>Japanese <span class="accent">Noren</span><br>Curtain</h1>
+    <div class="sub">Complete PDF pattern &amp; illustrated step-by-step guide.<br>Print at home — beginner friendly.</div>
+    <div class="badges">
+      <div class="badge fill">Instant Download</div>
+      <div class="badge">4 Sizes Included</div>
+      <div class="badge">A4 · US Letter</div>
+    </div>
+  </div>
+  <div class="right">
+    <svg width="470" height="560" viewBox="0 0 470 560" xmlns="http://www.w3.org/2000/svg">
+      <!-- doorway frame -->
+      <rect x="10" y="10" width="450" height="540" rx="8" fill="#EDE4D3"/>
+      <rect x="30" y="30" width="410" height="520" fill="#E2D6C0"/>
+      <!-- rod -->
+      <rect x="18" y="66" width="434" height="14" rx="7" fill="#2B2B2B"/>
+      <!-- panels -->
+      <path d="M52 80 L228 80 L228 470 Q170 502 118 480 Q78 464 50 476 Z" fill="#1E3556"/>
+      <path d="M242 80 L418 80 L424 474 Q368 500 314 482 Q272 468 242 478 Z" fill="#26436B"/>
+      <!-- split shadow -->
+      <rect x="228" y="80" width="14" height="390" fill="#E2D6C0"/>
+      <!-- seigaiha waves -->
+      <g fill="none" stroke="#F6F1E7" stroke-width="8" stroke-linecap="round" opacity="0.92">
+        <path d="M76 356 Q140 288 204 356"/>
+        <path d="M98 356 Q140 312 182 356"/>
+        <path d="M266 336 Q330 268 394 336"/>
+        <path d="M288 336 Q330 292 372 336"/>
+      </g>
+      <!-- vermilion sun -->
+      <circle cx="235" cy="200" r="34" fill="#C9452C"/>
+      <!-- floor line -->
+      <rect x="10" y="540" width="450" height="10" fill="#D8CBB2"/>
+    </svg>
+  </div>
+</body></html>

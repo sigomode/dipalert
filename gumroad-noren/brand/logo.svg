@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+  <!-- Horizontal lockup: icon + wordmark. Edit the <text> below to change the shop name. -->
+  <rect width="1200" height="320" fill="none"/>
+
+  <g transform="translate(36,28) scale(0.516)">
+    <rect width="512" height="512" rx="96" fill="#F6F1E7"/>
+    <rect x="72" y="108" width="368" height="16" rx="8" fill="#2B2B2B"/>
+    <circle cx="80" cy="116" r="14" fill="#2B2B2B"/>
+    <circle cx="432" cy="116" r="14" fill="#2B2B2B"/>
+    <path d="M118 124 L242 124 L242 396 Q198 420 158 400 Q126 386 112 396 Z" fill="#1E3556"/>
+    <path d="M270 124 L394 124 L400 396 Q360 418 320 402 Q288 390 270 398 Z" fill="#26436B"/>
+    <g fill="none" stroke="#F6F1E7" stroke-width="7" stroke-linecap="round" opacity="0.9">
+      <path d="M134 306 Q180 258 226 306"/>
+      <path d="M150 306 Q180 276 210 306"/>
+      <path d="M286 288 Q332 240 378 288"/>
+      <path d="M302 288 Q332 258 362 288"/>
+    </g>
+    <circle cx="256" cy="212" r="22" fill="#C9452C"/>
+  </g>
+
+  <text x="356" y="178" font-family="Georgia, 'Times New Roman', serif"
+        font-size="118" font-weight="700" letter-spacing="8" fill="#1E3556">NOREN</text>
+  <text x="360" y="240" font-family="Georgia, 'Times New Roman', serif"
+        font-size="46" font-style="italic" letter-spacing="14" fill="#C9452C">STUDIO</text>
+  <text x="364" y="288" font-family="Helvetica, Arial, sans-serif"
+        font-size="24" letter-spacing="5" fill="#6B7280">JAPANESE CURTAIN PATTERNS · PDF</text>
+</svg>
